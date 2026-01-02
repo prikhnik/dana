@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gulp SCSS Test</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="header__inner">
+            <a href="/" class="header__logo">
+                <img src="assets/images/dana_logo.svg" alt="Logo">
+            </a>
+
+            <nav class="header__nav">
+                <a href="kontakt.html" class="header__link">Kontakt</a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main class="main">
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero__image">
+            <img src="assets/images/hero.jpg" alt="Hero image">
+        </div>
+    </section>
+
+    <!-- Text block -->
+    <section class="text-block">
+        <div class="container">
+            <div class="text-block__inner">
+                <div class="text-block__subtitle">Setzen Sie auf eine sichere Zukunft</div>
+                <h1 class="text-block__title">Ausbildung bei DANA</h1>
+                <p class="text-block__text">
+                    Jedes Jahr bieten wir in unseren Senioreneinrichtungen und in der Zentralverwaltung zahlreiche
+                    Ausbildungsplätze an.
+                </p>
+                <p class="text-block__text">Wo immer du deinen Platz bei uns findest, dich erwartet stets ein
+                    kompetentes Team mit motivierten Mitarbeitern, die dir mit Rat und Tat zur Seite stehen!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form block -->
+    <section class="form-section">
+        <div class="container">
+            <div class="form-section__inner">
+                <form class="form" action="#" method="post">
+
+                    <!-- ===================== -->
+                    <!-- PERSON -->
+                    <!-- ===================== -->
+                    <div class="form__section">
+                        <h2 class="form__title">Persönliche Angaben</h2>
+
+                        <fieldset class="form__field form__radio">
+                            <legend>Geschlecht*</legend>
+
+                            <input type="radio" id="gender-male" name="gender" value="male" required>
+                            <label for="gender-male">männlich</label>
+
+                            <input type="radio" id="gender-female" name="gender" value="female">
+                            <label for="gender-female">weiblich</label>
+
+                            <input type="radio" id="gender-divers" name="gender" value="divers">
+                            <label for="gender-divers">divers</label>
+                        </fieldset>
+
+                        <div class="form__row form__row--2">
+                            <div class="form__field">
+                                <label for="firstname">Vorname*</label>
+                                <input type="text" id="firstname" name="firstname" required>
+                            </div>
+
+                            <div class="form__field">
+                                <label for="lastname">Nachname*</label>
+                                <input type="text" id="lastname" name="lastname" required>
+                            </div>
+                        </div>
+
+                        <div class="form__row form__row--2">
+                            <div class="form__field">
+                                <label for="birthdate">Geburtsdatum*</label>
+                                <input type="date" id="birthdate" name="birthdate" required>
+                            </div>
+
+                            <div class="form__field">
+                                <label for="birthplace">Geburtsort*</label>
+                                <input type="text" id="birthplace" name="birthplace" required>
+                            </div>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="staatsangehörigkeit">Staatsangehörigkeit*</label>
+                            <input type="text" id="staatsangehörigkeit" name="staatsangehörigkeit" required>
+                        </div>
+                    </div>
+
+                    <!-- ===================== -->
+                    <!-- CONTACT -->
+                    <!-- ===================== -->
+                    <div class="form__section">
+                        <div class="form__row form__row--2">
+                            <div class="form__field">
+                                <label for="street">Straße, Hausnummer*</label>
+                                <input type="text" id="street" name="street" required>
+                            </div>
+
+                            <div class="form__field">
+                                <label for="zip">PLZ*</label>
+                                <input type="text" id="zip" name="zip" required>
+                            </div>
+                        </div>
+
+                        <div class="form__row form__row--2">
+                            <div class="form__field">
+                                <label for="city">Ort*</label>
+                                <input type="text" id="city" name="city" required>
+                            </div>
+
+                            <div class="form__field">
+                                <label for="email">E-Mail*</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="phone">Telefonnummer*</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+
+                    <!-- ===================== -->
+                    <!-- SUBMIT -->
+                    <!-- ===================== -->
+                    <div class="form__actions">
+                        <button type="submit" class="btn">
+                            Absenden
+                        </button>
+                    </div>
+
+                </form>
+
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>

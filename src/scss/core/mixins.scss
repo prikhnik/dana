@@ -1,0 +1,13 @@
+@mixin hover($touch: false) {
+  @media (hover: hover) {
+    &:hover {
+      @content;
+    }
+  }
+
+  @if $touch == true {
+    &.is-hover {
+      @content;
+    }
+  }
+}

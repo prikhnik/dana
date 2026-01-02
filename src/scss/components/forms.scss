@@ -1,0 +1,93 @@
+form {
+  width: 100%;
+
+  label {
+    &.hidden {
+      position: absolute;
+      width: 0;
+      height: 0;
+      font-size: 0;
+      opacity: 0;
+      pointer-events: none;
+    }
+  }
+}
+
+textarea,
+input[type='text'],
+input[type='email'] {
+  min-width: 100%;
+  width: 100%;
+  max-width: 100%;
+  appearance: none;
+  outline: none;
+  box-shadow: none;
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+  font-family: var(--primary-font-family), sans-serif;
+  margin: 0;
+  &:active,
+  &:focus,
+  &:focus-visible {
+  }
+
+  &::placeholder {
+    opacity: 1;
+    @extend %font-inherit;
+  }
+
+  &::-webkit-contacts-auto-fill-button {
+    position: absolute;
+    right: 0;
+    display: none !important;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+input[type='text'],
+input[type='email'] {
+  &:-webkit-autofill,
+  &:-webkit-autofill:hover,
+  &:-webkit-autofill:focus {
+    -webkit-text-fill-color: var(--c-font-primary);
+    -webkit-box-shadow: 0 0 0 1000px var(--c-bg-primary) inset;
+    border: none;
+    outline: 1px solid var(--c-bg-primary);
+  }
+}
+
+input[type='submit'] {
+  appearance: none;
+  outline: none;
+  box-shadow: none;
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.discountBtn {
+  display: none;
+}
+
+
+.field {
+  flex: 1;
+
+  input {
+    width: 100%;
+    border-radius: 10px;
+    background: #100A36;
+    border: 1px solid #1D1550;
+    color: #fff;
+    padding: adaptive-value(9, 12) 15px;
+    font-size: adaptive-value(12, 14);
+    line-height: 1.6;
+
+    &::placeholder {
+      color: var(--c-text);
+    }
+  }
+}

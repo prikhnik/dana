@@ -1,0 +1,1 @@
+{"version":3,"sources":["main.js"],"names":["btn","document","getElementById","addEventListener","alert"],"mappings":"AAAA,MAAAA,IAAAC,SAAAC,eAAA,WACAF,IAAAG,iBAAA,QAAA,KACAC,MAAA","file":"main.js","sourcesContent":["const btn = document.getElementById('clickMe');\nbtn.addEventListener('click', () => {\n    alert('Кнопка работает!');\n});\n"]}

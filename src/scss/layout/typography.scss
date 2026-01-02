@@ -1,0 +1,36 @@
+@use '../core/functions' as *;
+@use '../core/mixins' as *;
+@use '../core/variables' as *;
+
+body {
+  color: var(--c-text);
+  font-family: var(--font-family-body), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+video,
+iframe {
+  vertical-align: top;
+}
+
+strong {
+  font-weight: 700;
+}
+
+h1 {
+
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  //font-family: var(--font-family-title), sans-serif;
+  color: var(--c-heading);
+}
